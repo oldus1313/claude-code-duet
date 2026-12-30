@@ -1,0 +1,12 @@
+{
+  "name": "libre-log",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // プレビューURLは作らない(血糖データの入口を増やさないため)
+  "preview_urls": false,
+  // 1時間に1回。1回で約12時間分が取れるので、数回失敗しても抜けない
+  "triggers": { "crons": ["7 * * * *"] },
+  // database_id は書かない。初回デプロイ時に自動で作られる
+  "d1_databases": [{ "binding": "DB", "database_name": "libre-log" }]
+}

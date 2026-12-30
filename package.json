@@ -1,0 +1,15 @@
+{
+  "name": "libre-log",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/unit.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "miniflare": "^5.20261217.1",
+    "wrangler": "^4.45.0"
+  }
+}
